@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TikTok & Douyin HD Clean - Purificador de Vídeos</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS v3 CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Outfit', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+      /* Smooth transitions and glows */
+      .glass-card {
+        background: rgba(17, 24, 39, 0.6);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .gradient-border:focus-within {
+        border-color: #6366f1;
+        box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.4);
+      }
+      /* Custom scrollbars */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0B0F19;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1F2937;
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #374151;
+      }
+      @keyframes pulse-slow {
+        0%, 100% { opacity: 0.15; transform: scale(1); }
+        50% { opacity: 0.25; transform: scale(1.1); }
+      }
+      .animate-pulse-slow {
+        animation: pulse-slow 8s infinite ease-in-out;
+      }
+    </style>
+  </head>
+  <body class="bg-[#0B0F19] text-gray-100 font-sans min-h-screen relative overflow-x-hidden selection:bg-indigo-500 selection:text-white">
+    
+    <!-- Ambient Blur Backgrounds -->
+    <div class="absolute top-0 left-1/4 w-[400px] h-[400px] bg-indigo-900/10 rounded-full blur-[120px] pointer-events-none animate-pulse-slow"></div>
+    <div class="absolute bottom-20 right-1/4 w-[500px] h-[500px] bg-pink-900/10 rounded-full blur-[150px] pointer-events-none animate-pulse-slow" style="animation-delay: 2s;"></div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-[#0B0F19]/80 backdrop-blur-md border-b border-gray-800/80 px-4 py-3.5 sm:px-6">
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-purple-600 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/25">
+            <i data-lucide="sparkles" class="w-5 h-5 text-white animate-pulse"></i>
+          </div>
+          <div>
+            <h1 class="font-display font-bold text-lg leading-tight text-white tracking-wide">
+              TikTok & Douyin <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-pink-400">HD Clean</span>
+            </h1>
+            <p class="text-[10px] text-gray-400 font-mono tracking-tight uppercase sm:block hidden">
+              Purificador Inteligente de Vídeos • TikTok & Douyin (China)
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-emerald-950/80 border border-emerald-800 text-emerald-400">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+            Purificador Digital Ativo
+          </span>
+          <button 
+            onclick="toggleFaq()"
+            class="p-2 text-gray-400 hover:text-white hover:bg-gray-800/50 rounded-lg transition-colors border border-transparent hover:border-gray-800"
+            title="Ajuda / FAQ"
+          >
+            <i data-lucide="help-circle" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8 sm:py-12 relative z-10">
+      
+      <!-- Pitch Hero Section -->
+      <section class="text-center mb-10 max-w-2xl mx-auto">
+        <span class="inline-block px-3 py-1 rounded-full text-[11px] font-semibold bg-indigo-950/60 border border-indigo-800/80 text-indigo-400 mb-4 tracking-wide uppercase font-display">
+          ⚡ 100% Funcional • Suporte a TikTok Global & Douyin (China)
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4 leading-tight">
+          Baixe sem Marca d'Água e <br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">
+            Torne o Vídeo Único para Repostagem
+          </span>
+        </h2>
+        <p class="text-sm sm:text-base text-gray-400 leading-relaxed">
+          Ideal para afiliados do TikTok Shopping, Dropshippers e Criadores Orgânicos. Remove marcas d'água de vídeos do TikTok e Douyin (China), limpa metadados embutidos e altera discretamente a estrutura de pixels e tempo para evitar shadowban.
+        </p>
+      </section>
+
+      <!-- FAQ Section (Hidden by default) -->
+      <section id="faq-section" class="hidden mb-8 bg-gray-900/50 border border-gray-800 rounded-2xl p-5 transition-all">
+        <div class="flex justify-between items-start mb-4">
+          <h3 class="font-display font-bold text-white flex items-center gap-2 text-sm sm:text-base">
+            <i data-lucide="info" class="w-5 h-5 text-indigo-400"></i> Como funciona a limpeza anti-reutilização?
+          </h3>
+          <button onclick="toggleFaq()" class="text-xs text-gray-400 hover:text-white">Fechar</button>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4 text-xs text-gray-400 leading-relaxed">
+          <div class="bg-gray-950/40 p-3.5 rounded-xl border border-gray-800/50">
+            <p class="font-semibold text-gray-300 mb-1 flex items-center gap-1.5">
+              <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-pink-400"></i> Remoção de Metadados
+            </p>
+            O MP4 original carrega a data de download, marca do celular, GPS e IDs. Nosso servidor limpa completamente essas tags com FFmpeg para simular um arquivo recém-gravado.
+          </div>
+          <div class="bg-gray-950/40 p-3.5 rounded-xl border border-gray-800/50">
+            <p class="font-semibold text-gray-300 mb-1 flex items-center gap-1.5">
+              <i data-lucide="hash" class="w-3.5 h-3.5 text-indigo-400"></i> Novo Código Hash (MD5)
+            </p>
+            Vídeos idênticos têm a mesma assinatura digital. Nós alteramos fisicamente a estrutura binária ao final do arquivo, garantindo um Hash criptográfico único e original.
+          </div>
+          <div class="bg-gray-950/40 p-3.5 rounded-xl border border-gray-800/50">
+            <p class="font-semibold text-gray-300 mb-1 flex items-center gap-1.5">
+              <i data-lucide="maximize" class="w-3.5 h-3.5 text-amber-400"></i> Distorção Pixelar Sutil
+            </p>
+            Ao aplicar um zoom invisível de 2% e alteração levíssima de cores, a localização geométrica dos pixels de cada frame é alterada, quebrando os detectores de plágio automatizados.
+          </div>
+          <div class="bg-gray-950/40 p-3.5 rounded-xl border border-gray-800/50">
+            <p class="font-semibold text-gray-300 mb-1 flex items-center gap-1.5">
+              <i data-lucide="volume-2" class="w-3.5 h-3.5 text-teal-400"></i> Sincronismo de Áudio
+            </p>
+            Ao acelerar em 1.5% o fluxo de áudio e vídeo de forma quase imperceptível, a timeline muda. O TikTok não consegue cruzar o áudio com as cópias já existentes na rede.
+          </div>
+        </div>
+      </section>
+
+      <!-- Alert Notification Banner -->
+      <div id="error-banner" class="hidden mb-6 p-4 bg-rose-950/60 border border-rose-800 text-rose-200 rounded-xl flex items-start gap-3 text-sm animate-fade-in">
+        <i data-lucide="alert-circle" class="w-5 h-5 text-rose-400 shrink-0 mt-0.5"></i>
+        <div>
+          <p class="font-semibold">Erro ao processar</p>
+          <p id="error-message" class="text-xs text-rose-300/90 mt-1"></p>
+        </div>
+      </div>
+
+      <!-- Main Input Form Area -->
+      <section class="glass-card rounded-2xl p-5 sm:p-6 shadow-xl mb-8">
+        <form id="analyze-form" onsubmit="handleAnalyze(event)" class="relative">
+          <div class="flex flex-col sm:flex-row items-stretch gap-3">
+            <div class="relative flex-1">
+              <div class="absolute inset-y-0 left-3.5 flex items-center pointer-events-none text-gray-500">
+                <i data-lucide="video" class="w-5 h-5"></i>
+              </div>
+              <input
+                type="url"
+                id="tiktok-url"
+                placeholder="Cole o link do TikTok ou Douyin da China aqui (ex: https://v.douyin.com/...)"
+                required
+                class="w-full bg-gray-950 border border-gray-800 text-white rounded-xl py-3.5 pl-11 pr-10 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500/30 text-sm transition-all placeholder:text-gray-600"
+              />
+              <button
+                type="button"
+                onclick="clearUrl()"
+                class="absolute inset-y-0 right-3 flex items-center text-gray-500 hover:text-white"
+              >
+                <i data-lucide="trash-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <button
+              type="submit"
+              id="submit-btn"
+              class="bg-indigo-600 hover:bg-indigo-500 disabled:bg-gray-800 text-white font-medium rounded-xl px-6 py-3.5 text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/15 cursor-pointer disabled:cursor-not-allowed shrink-0"
+            >
+              <span id="btn-text">Analisar Vídeo</span>
+              <i data-lucide="chevron-right" id="btn-icon" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </form>
+
+        <!-- Fast Test Demo button -->
+        <div id="demo-banner" class="mt-4 flex flex-wrap items-center gap-2 justify-between text-xs text-gray-500 border-t border-gray-800/50 pt-4">
+          <span>Sem link de vídeo agora? Teste o purificador com nosso vídeo demonstração:</span>
+          <button 
+            type="button"
+            onclick="loadDemo()"
+            class="inline-flex items-center gap-1 text-indigo-400 hover:text-indigo-300 font-medium transition-colors bg-indigo-950/40 hover:bg-indigo-950/80 border border-indigo-900/50 px-2.5 py-1 rounded-lg"
+          >
+            🧪 Carregar Link de Exemplo (Demo)
+          </button>
+        </div>
+      </section>
+
+      <!-- Analyzing State Block -->
+      <section id="analyzing-state" class="hidden text-center py-12 glass-card rounded-2xl mb-8 animate-pulse">
+        <i data-lucide="refresh-cw" class="w-8 h-8 text-indigo-500 animate-spin mx-auto mb-4"></i>
+        <p class="text-sm text-gray-300 font-medium">Contatando servidor e buscando informações de vídeo...</p>
+        <p class="text-xs text-gray-500 mt-1">Extraindo streams HD sem marca d'água originais.</p>
+      </section>
+
+      <!-- Processing Active State Block (FFmpeg cleaning) -->
+      <section id="processing-state" class="hidden bg-gray-900/80 border-2 border-indigo-500/40 rounded-2xl p-6 sm:p-8 mb-8 shadow-2xl">
+        <div class="flex flex-col md:flex-row items-center gap-6 justify-between border-b border-gray-800 pb-6 mb-6">
+          <div>
+            <h3 class="font-display font-bold text-lg text-white flex items-center gap-2">
+              <i data-lucide="refresh-cw" class="w-5 h-5 text-indigo-500 animate-spin"></i>
+              Purificação Ativa via FFmpeg no Servidor
+            </h3>
+            <p class="text-xs text-gray-400 mt-1">
+              Isolando o arquivo de vídeo original e modificando metadados sensíveis...
+            </p>
+          </div>
+          <div class="text-right shrink-0">
+            <span id="progress-percent" class="font-mono text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-pink-400">
+              0%
+            </span>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full bg-gray-950 h-2.5 rounded-full overflow-hidden mb-6 border border-gray-800">
+          <div id="progress-fill" class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+
+        <!-- Simulated log steps -->
+        <div class="space-y-3" id="log-steps-container">
+          <!-- Steps will be dynamically styled here with JavaScript -->
+        </div>
+      </section>
+
+      <!-- Success Download Block -->
+      <section id="success-state" class="hidden bg-emerald-950/40 border border-emerald-800/80 rounded-2xl p-6 mb-8 text-center animate-fade-in">
+        <div class="w-12 h-12 rounded-full bg-emerald-500/10 border border-emerald-500 text-emerald-400 flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="check-circle" class="w-6 h-6"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-white">Vídeo Purificado e Pronto!</h3>
+        <p class="text-sm text-gray-300 mt-2 max-w-lg mx-auto">
+          O arquivo final foi completamente limpo e re-codificado. O download iniciou automaticamente em alta resolução livre de marcas d'água.
+        </p>
+        
+        <!-- Gallery Guide Helper -->
+        <div class="bg-gray-950/60 rounded-xl p-4 mt-5 text-left max-w-md mx-auto border border-gray-800">
+          <p class="text-xs font-semibold text-indigo-400 flex items-center gap-1.5 mb-1.5">
+            <i data-lucide="info" class="w-4 h-4"></i> Como salvar na Galeria (Celular):
+          </p>
+          <ol class="text-[11px] text-gray-400 space-y-1.5 list-decimal pl-4 leading-normal">
+            <li>O arquivo está na sua pasta padrão de <strong class="text-gray-300">Downloads</strong> no navegador.</li>
+            <li>Abra o gerenciador de <strong class="text-gray-300">Arquivos</strong> ou <strong className="text-gray-300">Downloads</strong> do seu celular.</li>
+            <li>Clique no vídeo limpo, selecione <strong class="text-gray-300">Compartilhar</strong> e clique em <strong class="text-gray-300">Salvar Vídeo</strong> para enviar automaticamente para a Galeria/Fotos.</li>
+          </ol>
+        </div>
+
+        <div class="mt-6 flex justify-center gap-3">
+          <button
+            onclick="resetApp()"
+            class="px-5 py-2.5 rounded-lg text-xs font-semibold bg-gray-900 border border-gray-800 hover:bg-gray-800 text-white transition-all cursor-pointer"
+          >
+            Purificar Outro Link
+          </button>
+        </div>
+      </section>
+
+      <!-- Video Details & Actions Block -->
+      <section id="result-state" class="hidden grid md:grid-cols-12 gap-6 mb-8 animate-fade-in">
+        
+        <!-- Left: Video Metadata Cover Card -->
+        <div class="md:col-span-5 glass-card rounded-2xl p-4 flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="relative aspect-[9/16] max-h-[350px] w-full rounded-xl overflow-hidden bg-gray-950 border border-gray-800">
+              <img id="video-cover" src="" alt="Capa do Vídeo" class="w-full h-full object-cover" />
+              <div class="absolute top-2.5 left-2.5 bg-black/70 backdrop-blur-md px-2 py-1 rounded-md text-[10px] font-mono text-indigo-300 border border-indigo-900/50" id="video-id-badge">
+                ID: --
+              </div>
+              <div class="absolute bottom-2.5 right-2.5 bg-black/80 px-2 py-1 rounded-md text-[10px] font-mono text-white" id="video-duration-badge">
+                Duração: --
+              </div>
+            </div>
+
+            <!-- Author Card -->
+            <div class="flex items-center gap-3 mt-4 bg-gray-950/50 p-3 rounded-xl border border-gray-800/40">
+              <img id="author-avatar" src="" alt="Avatar" class="w-9 h-9 rounded-full object-cover border border-gray-700 bg-gray-900" />
+              <div class="overflow-hidden">
+                <p id="author-nickname" class="text-xs font-bold text-white truncate">Autor</p>
+                <p id="author-username" class="text-[10px] text-gray-500 font-mono truncate">@usuario</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Title description -->
+          <div class="mt-4 pt-3 border-t border-gray-800/50">
+            <p id="video-title" class="text-xs font-medium text-gray-300 italic line-clamp-3">
+              "Legenda do vídeo"
+            </p>
+            <p id="video-music" class="text-[10px] text-gray-500 font-mono mt-2 truncate flex items-center gap-1">
+              <i data-lucide="music" class="w-3 h-3 text-indigo-400"></i> Trilha Original
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Configurations Panel & Clean Action -->
+        <div class="md:col-span-7 flex flex-col gap-5">
+          
+          <!-- Treatment Configs -->
+          <div class="glass-card rounded-2xl p-5 shadow-lg">
+            <h3 class="font-display font-bold text-sm text-white mb-4 flex items-center gap-2 border-b border-gray-800 pb-3">
+              <i data-lucide="sparkles" class="w-4.5 h-4.5 text-indigo-400"></i>
+              Opções de Originalidade Anti-Algoritmo
+            </h3>
+
+            <div class="space-y-4">
+              <!-- Extreme Purifier Mode -->
+              <div class="p-3.5 rounded-xl bg-indigo-950/40 border border-indigo-500/30 flex flex-col sm:flex-row items-start justify-between gap-4">
+                <div class="space-y-1">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9px] font-bold bg-gradient-to-r from-indigo-500 to-pink-500 text-white uppercase tracking-wider">
+                    ✨ ULTRA RECOMENDADO
+                  </span>
+                  <label class="text-xs font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-200 via-purple-200 to-pink-200 cursor-pointer flex items-center gap-1.5" for="clean-extreme">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-indigo-400 shrink-0"></i> Modo Purificação Extrema (Gravação Nova)
+                  </label>
+                  <p class="text-[10.5px] text-gray-400 leading-normal">
+                    Re-codifica o vídeo frame por frame, recriando o arquivo do absoluto zero. Elimina todos os rastros, assinaturas de câmeras, marcas d'água invisíveis de redes e metadados ocultos.
+                  </p>
+                </div>
+                <div class="flex items-center gap-2 self-end sm:self-start shrink-0 mt-1">
+                  <input type="checkbox" id="clean-extreme" checked class="w-5 h-5 accent-indigo-500 rounded border-indigo-500 bg-gray-950 cursor-pointer" />
+                </div>
+              </div>
+
+              <!-- Meta option -->
+              <div class="flex items-start justify-between gap-4 border-t border-gray-800/40 pt-3">
+                <div class="space-y-0.5">
+                  <label class="text-xs font-bold text-gray-200 cursor-pointer flex items-center gap-1.5" for="clean-metadata">
+                    <i data-lucide="trash-2" class="w-3.5 h-3.5 text-indigo-400"></i> Remover Metadados (EXIF)
+                  </label>
+                  <p class="text-[10.5px] text-gray-500 leading-normal">
+                    Apaga dados internos, data de gravação, GPS e IDs de download vinculados.
+                  </p>
+                </div>
+                <input type="checkbox" id="clean-metadata" checked class="w-4.5 h-4.5 accent-indigo-500 rounded border-gray-800 bg-gray-950 cursor-pointer mt-0.5" />
+              </div>
+
+              <!-- Hash option -->
+              <div class="flex items-start justify-between gap-4 border-t border-gray-800/40 pt-3">
+                <div class="space-y-0.5">
+                  <label class="text-xs font-bold text-gray-200 cursor-pointer flex items-center gap-1.5" for="clean-hash">
+                    <i data-lucide="hash" class="w-3.5 h-3.5 text-pink-400"></i> Alterar Assinatura Digital (Hash)
+                  </label>
+                  <p class="text-[10.5px] text-gray-500 leading-normal">
+                    Altera a assinatura MD5 adicionando dados binários neutros e imperceptíveis.
+                  </p>
+                </div>
+                <input type="checkbox" id="clean-hash" checked class="w-4.5 h-4.5 accent-indigo-500 rounded border-gray-800 bg-gray-950 cursor-pointer mt-0.5" />
+              </div>
+
+              <!-- Zoom option -->
+              <div class="flex items-start justify-between gap-4 border-t border-gray-800/40 pt-3">
+                <div class="space-y-0.5">
+                  <label class="text-xs font-bold text-gray-200 cursor-pointer flex items-center gap-1.5" for="clean-zoom">
+                    <i data-lucide="maximize" class="w-3.5 h-3.5 text-amber-400"></i> Zoom Inteligente Sutil (1.02x)
+                  </label>
+                  <p class="text-[10.5px] text-gray-500 leading-normal">
+                    Micro-ampliação imperceptível de 2% para mudar a matriz de coordenadas de pixels.
+                  </p>
+                </div>
+                <input type="checkbox" id="clean-zoom" checked class="w-4.5 h-4.5 accent-indigo-500 rounded border-gray-800 bg-gray-950 cursor-pointer mt-0.5" />
+              </div>
+
+              <!-- Contrast option -->
+              <div class="flex items-start justify-between gap-4 border-t border-gray-800/40 pt-3">
+                <div class="space-y-0.5">
+                  <label class="text-xs font-bold text-gray-200 cursor-pointer flex items-center gap-1.5" for="clean-color">
+                    <i data-lucide="layers" class="w-3.5 h-3.5 text-teal-400"></i> Modificação Cromática Leve (+0.5%)
+                  </label>
+                  <p class="text-[10.5px] text-gray-500 leading-normal">
+                    Ajustes de tom milimétricos que quebram as assinaturas de cores dos detectores de IA.
+                  </p>
+                </div>
+                <input type="checkbox" id="clean-color" checked class="w-4.5 h-4.5 accent-indigo-500 rounded border-gray-800 bg-gray-950 cursor-pointer mt-0.5" />
+              </div>
+
+              <!-- Speed Option -->
+              <div class="flex items-start justify-between gap-4 border-t border-gray-800/40 pt-3">
+                <div class="space-y-0.5">
+                  <label class="text-xs font-bold text-gray-200 cursor-pointer flex items-center gap-1.5" for="clean-speed">
+                    <i data-lucide="volume-2" class="w-3.5 h-3.5 text-indigo-400"></i> Micro Aceleração Acústica (1.015x)
+                  </label>
+                  <p class="text-[10.5px] text-gray-500 leading-normal">
+                    Modifica a velocidade do vídeo em 1.5% mudando a timeline sem alterar a voz natural.
+                  </p>
+                </div>
+                <input type="checkbox" id="clean-speed" checked class="w-4.5 h-4.5 accent-indigo-500 rounded border-gray-800 bg-gray-950 cursor-pointer mt-0.5" />
+              </div>
+
+              <!-- Mirror option -->
+              <div class="flex items-start justify-between gap-4 border-t border-gray-800/40 pt-3">
+                <div class="space-y-0.5">
+                  <label class="text-xs font-bold text-gray-200 cursor-pointer flex items-center gap-1.5" for="clean-mirror">
+                    <i data-lucide="eye" class="w-3.5 h-3.5 text-purple-400"></i> Espelhar Vídeo (Inversão Horizontal)
+                  </label>
+                  <p class="text-[10.5px] text-gray-500 leading-normal">
+                    Altera as posições laterais da imagem (Ideal para reviews e tutoriais de produtos).
+                  </p>
+                </div>
+                <input type="checkbox" id="clean-mirror" class="w-4.5 h-4.5 accent-indigo-500 rounded border-gray-800 bg-gray-950 cursor-pointer mt-0.5" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Quality selection and main action button -->
+          <div class="glass-card rounded-2xl p-5 shadow-lg flex flex-col justify-between flex-1">
+            <div>
+              <h4 class="font-display font-bold text-xs text-white mb-3 tracking-wide uppercase">
+                Qualidade do Vídeo de Origem
+              </h4>
+              <div class="grid grid-cols-2 gap-3 mb-5">
+                <button
+                  type="button"
+                  id="quality-hd-btn"
+                  onclick="selectQuality('hd')"
+                  class="py-3 px-4 rounded-xl border text-xs font-bold flex flex-col items-center gap-1 transition-all bg-indigo-600/10 border-indigo-500 text-indigo-400"
+                >
+                  <span class="text-white">Alta Resolução (HD)</span>
+                  <span class="text-[10px] font-mono font-medium text-indigo-300">Vídeo Ultra Limpo</span>
+                </button>
+                <button
+                  type="button"
+                  id="quality-sd-btn"
+                  onclick="selectQuality('sd')"
+                  class="py-3 px-4 rounded-xl border text-xs font-bold flex flex-col items-center gap-1 transition-all bg-gray-950/40 border-gray-800 hover:border-gray-700 text-gray-400"
+                >
+                  <span class="text-white">Resolução Padrão</span>
+                  <span class="text-[10px] font-mono font-medium text-gray-500">Vídeo Comprimido</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <button
+                type="button"
+                onclick="processAndPurifyVideo()"
+                class="w-full bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500 text-white font-bold py-4 px-6 rounded-xl text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/20 cursor-pointer"
+              >
+                <i data-lucide="download" class="w-5 h-5 animate-bounce"></i>
+                Limpar Metadados e Baixar Agora
+              </button>
+              <button
+                type="button"
+                onclick="resetApp()"
+                class="w-full bg-gray-950 hover:bg-gray-900 border border-gray-800 hover:border-gray-700 text-gray-400 hover:text-white font-medium py-2.5 px-6 rounded-xl text-xs transition-all cursor-pointer"
+              >
+                Analisar outro link
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Bottom benefits grids -->
+      <section class="grid sm:grid-cols-3 gap-4">
+        <div class="bg-gray-900/20 border border-gray-800/60 p-4 rounded-2xl flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0 border border-emerald-500/20">
+            <i data-lucide="check-circle" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-xs text-white">Sem Marca d'Água</h4>
+            <p class="text-[10.5px] text-gray-500 mt-1 leading-normal">
+              Bypass total das logos flutuantes do TikTok na imagem final do vídeo.
+            </p>
+          </div>
+        </div>
+        <div class="bg-gray-900/20 border border-gray-800/60 p-4 rounded-2xl flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0 border border-indigo-500/20">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-xs text-white">100% Originalizado</h4>
+            <p class="text-[10.5px] text-gray-500 mt-1 leading-normal">
+              Modifica hashes e pixels de forma invisível para burlar filtros de IA de redes sociais.
+            </p>
+          </div>
+        </div>
+        <div class="bg-gray-900/20 border border-gray-800/60 p-4 rounded-2xl flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-pink-500/10 text-pink-400 flex items-center justify-center shrink-0 border border-pink-500/20">
+            <i data-lucide="download" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-xs text-white">Alta Resolução</h4>
+            <p class="text-[10.5px] text-gray-500 mt-1 leading-normal">
+              Preserva a resolução nativa original de 1080p sem comprimir pixels desnecessariamente.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800/50 mt-16 py-8 text-center text-xs text-gray-500 bg-[#070911]">
+      <div class="max-w-6xl mx-auto px-4 space-y-2">
+        <p class="font-display font-semibold text-gray-400">
+          TikTok HD Clean — Purificador Digital de Conteúdo
+        </p>
+        <p class="max-w-md mx-auto leading-relaxed">
+          Desenvolvido para afiliados do TikTok Shopping, Dropshippers e Criadores Orgânicos que precisam reutilizar e refazer a identidade digital de seus vídeos com segurança.
+        </p>
+        <div class="pt-4 text-[10px] text-gray-600 font-mono">
+          Serviço Ativo • Criptografia de Ponta • Purificação via FFmpeg 4.4
+        </div>
+      </div>
+    </footer>
+
+    <!-- App State and Processing Scripts -->
+    <script>
+      // Global State
+      let videoData = null;
+      let selectedQuality = 'hd';
+      let isProcessing = false;
+      let progressTimer = null;
+      let currentProgress = 0;
+      let currentStep = 0;
+
+      // Base API URL detection (auto-resolves relative to page origin)
+      const API_BASE = window.location.origin;
+
+      const STEPS_TEXTS = [
+        "Conectando ao servidor e obtendo vídeo original de alta qualidade...",
+        "Limpando todos os cabeçalhos de metadados EXIF, GPS e ID de dispositivo...",
+        "Aplicando modificações geométricas de pixel (Zoom Inteligente 1.02x)...",
+        "Ajustando parâmetros cromáticos do vídeo (Brilho e Contraste em nível micro)...",
+        "Sincronizando áudio com micro aceleração acústica (Linha de tempo 1.015x)...",
+        "Regerando assinatura hash digital MD5/SHA256 única...",
+        "Finalizando e compactando arquivo original em alta resolução..."
+      ];
+
+      // Initialize Lucide Icons
+      document.addEventListener("DOMContentLoaded", () => {
+        lucide.createIcons();
+      });
+
+      // Show/Hide FAQ
+      function toggleFaq() {
+        const faq = document.getElementById("faq-section");
+        faq.classList.toggle("hidden");
+      }
+
+      // Clear url input
+      function clearUrl() {
+        document.getElementById("tiktok-url").value = "";
+        resetApp();
+      }
+
+      // Paste Demo URL
+      function loadDemo() {
+        const demoUrl = "https://www.tiktok.com/@tiktok/video/7106831411516050734";
+        document.getElementById("tiktok-url").value = demoUrl;
+        
+        // Show simulated fast response for demo so the user can test the cleaning controls instantly
+        showError(null);
+        hideAllStates();
+        showState("analyzing-state");
+
+        setTimeout(() => {
+          videoData = {
+            id: "7106831411516050734",
+            title: "Dicas de criação original de conteúdo para o TikTok! 🚀 #creators #tiktoktips #tutorial",
+            cover: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=500&auto=format&fit=crop&q=60",
+            play: "https://www.w3schools.com/html/mov_bbb.mp4",
+            hdplay: "https://www.w3schools.com/html/mov_bbb.mp4",
+            wmplay: "https://www.w3schools.com/html/mov_bbb.mp4",
+            duration: 10,
+            music_info: { title: "Som original - Criadores de Elite" },
+            author: {
+              id: "6891234567891",
+              unique_id: "tiktok_creators_brasil",
+              nickname: "TikTok Criadores",
+              avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=60"
+            }
+          };
+          displayVideoResult();
+        }, 800);
+      }
+
+      // Select quality type
+      function selectQuality(q) {
+        selectedQuality = q;
+        const hdBtn = document.getElementById("quality-hd-btn");
+        const sdBtn = document.getElementById("quality-sd-btn");
+
+        if (q === 'hd') {
+          hdBtn.className = "py-3 px-4 rounded-xl border text-xs font-bold flex flex-col items-center gap-1 transition-all bg-indigo-600/10 border-indigo-500 text-indigo-400";
+          sdBtn.className = "py-3 px-4 rounded-xl border text-xs font-bold flex flex-col items-center gap-1 transition-all bg-gray-950/40 border-gray-800 hover:border-gray-700 text-gray-400";
+        } else {
+          sdBtn.className = "py-3 px-4 rounded-xl border text-xs font-bold flex flex-col items-center gap-1 transition-all bg-indigo-600/10 border-indigo-500 text-indigo-400";
+          hdBtn.className = "py-3 px-4 rounded-xl border text-xs font-bold flex flex-col items-center gap-1 transition-all bg-gray-950/40 border-gray-800 hover:border-gray-700 text-gray-400";
+        }
+      }
+
+      // App state helpers
+      function showState(id) {
+        document.getElementById(id).classList.remove("hidden");
+      }
+
+      // Hide app state helper
+      function hideState(id) {
+        document.getElementById(id).classList.add("hidden");
+      }
+
+      function hideAllStates() {
+        hideState("analyzing-state");
+        hideState("processing-state");
+        hideState("success-state");
+        hideState("result-state");
+      }
+
+      function showError(msg) {
+        const banner = document.getElementById("error-banner");
+        const msgEl = document.getElementById("error-message");
+        if (msg) {
+          msgEl.textContent = msg;
+          banner.classList.remove("hidden");
+          banner.scrollIntoView({ behavior: 'smooth' });
+        } else {
+          banner.classList.add("hidden");
+        }
+      }
+
+      function resetApp() {
+        videoData = null;
+        isProcessing = false;
+        clearInterval(progressTimer);
+        showError(null);
+        hideAllStates();
+        
+        // Reset submit button state
+        document.getElementById("submit-btn").removeAttribute("disabled");
+        document.getElementById("btn-text").textContent = "Analisar Vídeo";
+      }
+
+      // Call API to analyze TikTok url
+      async function handleAnalyze(e) {
+        if (e) e.preventDefault();
+        const urlInput = document.getElementById("tiktok-url").value.trim();
+        if (!urlInput) return;
+
+        showError(null);
+        hideAllStates();
+        showState("analyzing-state");
+
+        // Set button to loading
+        document.getElementById("submit-btn").setAttribute("disabled", "true");
+        document.getElementById("btn-text").textContent = "Analisando...";
+
+        try {
+          const response = await fetch(`${API_BASE}/api/tiktok-info`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ url: urlInput })
+          });
+
+          const data = await response.json();
+
+          if (!response.ok) {
+            throw new Error(data.error || "Não foi possível analisar o link. Verifique se o link está correto e público.");
+          }
+
+          videoData = data;
+          displayVideoResult();
+        } catch (err) {
+          console.error(err);
+          showError(err.message || "Erro de conexão com o servidor. Verifique e tente novamente.");
+          hideAllStates();
+          document.getElementById("submit-btn").removeAttribute("disabled");
+          document.getElementById("btn-text").textContent = "Analisar Vídeo";
+        }
+      }
+
+      // Render the fetched video details in UI
+      function displayVideoResult() {
+        hideAllStates();
+        showState("result-state");
+
+        // Fill HTML components
+        document.getElementById("video-cover").src = videoData.cover;
+        document.getElementById("video-id-badge").textContent = `ID: ${videoData.id}`;
+        document.getElementById("video-duration-badge").textContent = `Duração: ${videoData.duration ? videoData.duration + 's' : 'N/A'}`;
+        document.getElementById("author-avatar").src = videoData.author.avatar || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150';
+        document.getElementById("author-nickname").textContent = videoData.author.nickname || 'Criador do TikTok';
+        document.getElementById("author-username").textContent = `@${videoData.author.unique_id || 'tiktok_user'}`;
+        document.getElementById("video-title").textContent = `"${videoData.title || 'Sem título'}"`;
+        document.getElementById("video-music").innerHTML = `<i data-lucide="music" class="w-3 h-3 text-indigo-400 inline-block mr-1"></i> Trilha: ${videoData.music_info ? videoData.music_info.title : 'Som original'}`;
+
+        // Select default HD
+        selectQuality('hd');
+
+        // Re-generate Lucide icons to draw on the newly rendered components
+        lucide.createIcons();
+
+        // Scroll smooth to result
+        document.getElementById("result-state").scrollIntoView({ behavior: 'smooth' });
+      }
+
+      // Initialize status logging list in UI
+      function renderLogSteps() {
+        const container = document.getElementById("log-steps-container");
+        container.innerHTML = "";
+
+        STEPS_TEXTS.forEach((step, index) => {
+          const stepDiv = document.createElement("div");
+          stepDiv.id = `log-step-${index}`;
+          stepDiv.className = "flex items-start gap-3 text-xs text-gray-600 transition-colors duration-300";
+          
+          stepDiv.innerHTML = `
+            <div class="mt-0.5 shrink-0" id="log-step-icon-${index}">
+              <div class="w-4 h-4 rounded-full border border-gray-700 bg-gray-950 shrink-0 flex items-center justify-center text-[9px] font-mono">${index + 1}</div>
+            </div>
+            <p>${step}</p>
+          `;
+          container.appendChild(stepDiv);
+        });
+      }
+
+      // Update active logs state in list
+      function updateLogStepUI(stepIndex, status) {
+        const stepDiv = document.getElementById(`log-step-${stepIndex}`);
+        const iconDiv = document.getElementById(`log-step-icon-${stepIndex}`);
+        if (!stepDiv || !iconDiv) return;
+
+        if (status === 'active') {
+          stepDiv.className = "flex items-start gap-3 text-xs text-indigo-400 font-medium transition-colors duration-300";
+          iconDiv.innerHTML = `<i data-lucide="refresh-cw" class="w-4 h-4 text-indigo-500 animate-spin shrink-0"></i>`;
+        } else if (status === 'done') {
+          stepDiv.className = "flex items-start gap-3 text-xs text-emerald-400 transition-colors duration-300";
+          iconDiv.innerHTML = `<i data-lucide="check-circle" class="w-4 h-4 text-emerald-500 shrink-0"></i>`;
+        }
+        lucide.createIcons();
+      }
+
+      // Trigger the backend video downloading, metadata cleaning and micro-editing
+      async function processAndPurifyVideo() {
+        if (!videoData) return;
+
+        isProcessing = true;
+        showError(null);
+        hideAllStates();
+        showState("processing-state");
+
+        // Initialize progress simulation
+        currentProgress = 5;
+        currentStep = 0;
+        
+        const fill = document.getElementById("progress-fill");
+        const percent = document.getElementById("progress-percent");
+        
+        fill.style.width = `${currentProgress}%`;
+        percent.textContent = `${currentProgress}%`;
+
+        renderLogSteps();
+        updateLogStepUI(0, 'active');
+
+        // Increment simulated progress steps over time
+        progressTimer = setInterval(() => {
+          if (currentStep < STEPS_TEXTS.length - 1) {
+            updateLogStepUI(currentStep, 'done');
+            currentStep++;
+            updateLogStepUI(currentStep, 'active');
+            
+            currentProgress = Math.floor((currentStep / STEPS_TEXTS.length) * 95);
+            fill.style.width = `${currentProgress}%`;
+            percent.textContent = `${currentProgress}%`;
+          }
+        }, 1800);
+
+        // Fetch inputs from options checkboxes
+        const optionsObj = {
+          videoUrl: selectedQuality === 'hd' ? videoData.hdplay : videoData.play,
+          filename: videoData.title ? videoData.title.substring(0, 30) : "video_tiktok",
+          stripMetadata: document.getElementById("clean-metadata").checked,
+          extremeClean: document.getElementById("clean-extreme").checked,
+          changeHash: document.getElementById("clean-hash").checked,
+          zoom: document.getElementById("clean-zoom").checked,
+          visualTweak: document.getElementById("clean-color").checked,
+          speedTweak: document.getElementById("clean-speed").checked,
+          mirror: document.getElementById("clean-mirror").checked
+        };
+
+        try {
+          const response = await fetch(`${API_BASE}/api/download-clean`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(optionsObj)
+          });
+
+          if (!response.ok) {
+            const errData = await response.json().catch(() => ({}));
+            throw new Error(errData.error || "Erro no processador de vídeo do servidor.");
+          }
+
+          // Complete progress
+          clearInterval(progressTimer);
+          updateLogStepUI(currentStep, 'done');
+          
+          fill.style.width = "100%";
+          percent.textContent = "100%";
+
+          // Download stream as blob and trigger browser save
+          const blob = await response.blob();
+          const blobUrl = window.URL.createObjectURL(blob);
+          
+          const a = document.createElement("a");
+          a.href = blobUrl;
+          const cleanName = (videoData.title || "video").substring(0, 20).replace(/[^a-zA-Z0-9]/g, "_");
+          a.download = `${cleanName}_original_clean.mp4`;
+          document.body.appendChild(a);
+          a.click();
+          
+          // Cleanup
+          window.URL.revokeObjectURL(blobUrl);
+          document.body.removeChild(a);
+
+          // Render Success Panel
+          setTimeout(() => {
+            hideAllStates();
+            showState("success-state");
+            document.getElementById("success-state").scrollIntoView({ behavior: 'smooth' });
+          }, 800);
+
+        } catch (err) {
+          console.error(err);
+          clearInterval(progressTimer);
+          showError(err.message || "Houve um erro no servidor ao re-processar o vídeo.");
+          hideAllStates();
+          showState("result-state");
+        } finally {
+          isProcessing = false;
+        }
+      }
+    </script>
+  </body>
+</html>
